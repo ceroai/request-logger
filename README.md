@@ -1,5 +1,8 @@
 # Request Logging API
 
+**Service owners:**
+- [@JoshuaDib1](https://github.com/JoshuaDib1)
+
 This is a simple API built with FastAPI that logs the details of every incoming HTTP request. It is designed to be deployed as a serverless container on Google Cloud Run.
 
 ## Features
